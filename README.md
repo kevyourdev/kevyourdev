@@ -26,8 +26,9 @@ Full-stack software engineer based in **Taipei, Taiwan** 🇹🇼, building AI-p
 
 ## 🤝 Find me
 
+[![Website](https://img.shields.io/badge/Website-kevyourdev.com-111111?style=flat&logo=googlechrome&logoColor=white)](https://www.kevyourdev.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-kevyourdev-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kevyourdev)
 
 ---
 
-<sub>This repo also hosts the source for my personal site (kevyourdev.xyz).</sub>
+<sub>This repo also hosts the source for my personal site.</sub>
