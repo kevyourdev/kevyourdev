@@ -1,8 +1,8 @@
 # Hey, I'm Kevin 👋
 
 Full-stack software engineer based in **Taipei, Taiwan** 🇹🇼, building AI-powered products on the web and mobile.
-Website: https://www.kevyourdev.com/
 
+- 🤙🏼 **Website:** https://www.kevyourdev.com/
 - 🧑‍💻 **Built:** backend APIs for eSIM systems at VOCOM International; frontend development at IBM; internships in FinTech (CTBC Bank), blockchain (Fansi), and Android (SABF)
 - 🎓 B.S. Computer Science & Information Engineering, National Chung Cheng University
 - 🌏 Bilingual English / Mandarin: 10 years in Canada, TOEIC 990
