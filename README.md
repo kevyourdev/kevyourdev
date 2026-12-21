@@ -2,7 +2,6 @@
 
 Full-stack software engineer based in **Taipei, Taiwan** 🇹🇼, building AI-powered products on the web and mobile.
 
-- 🏠 **Now:** Software Engineer at **LargeHome**, an AI-powered home furnishing platform (Next.js frontend + Python/FastAPI microservices on Azure)
 - 🎙️ **Side project:** the companion app and dashboard for the podcast **電扶梯走左邊 (Left Side Escalator)**, built with Next.js and Expo/React Native
 - 🧑‍💻 **Previously:** backend APIs for eSIM systems at VOCOM International; frontend development at IBM; internships in FinTech (CTBC Bank), blockchain (Fansi), and Android (SABF)
 - 🎓 B.S. Computer Science & Information Engineering, National Chung Cheng University
